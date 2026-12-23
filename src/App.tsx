@@ -289,7 +289,15 @@ export default function App({ initialAuth, signInOutcome }: AppProps) {
               <a href="https://github.com/GekkeTovie/the-question-garden" target="_blank" rel="noreferrer">
                 GitHub
               </a>{' '}
-              &middot; MIT licence &middot; made by GekkeTovie.
+              &middot; MIT licence &middot; made by{' '}
+              <a href="https://github.com/GekkeTovie" target="_blank" rel="noopener noreferrer">
+                GekkeTovie
+              </a>{' '}
+              &middot;{' '}
+              <a href="https://tovie.it.com" target="_blank" rel="noopener noreferrer">
+                tovie.it.com
+              </a>
+              .
             </p>
           </div>
           <div className="footer-col">

@@ -13,7 +13,7 @@ that help you notice what you worked out, and you write the takeaway in your own
 - **Play:** https://the-question-garden.vercel.app
 - **Source:** https://github.com/GekkeTovie/the-question-garden
 - **Quest:** https://github.com/pollinations/pollinations/issues/23941
-- Built by [GekkeTovie](https://github.com/GekkeTovie). MIT licence.
+- Built by [GekkeTovie](https://github.com/GekkeTovie) · [tovie.it.com](https://tovie.it.com). MIT licence.
 
 ![The Question Garden landing page](docs/screenshots/desktop.jpg)
 
